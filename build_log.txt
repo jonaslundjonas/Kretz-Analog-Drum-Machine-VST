@@ -1,0 +1,74 @@
+[  1%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/PluginProcessor.cpp.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:2:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:8:26: warning: unused parameter 'midiNoteNumber' [-Wunused-parameter]
+    8 |   bool appliesToNote(int midiNoteNumber) override { return true; }
+      |                          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:9:29: warning: unused parameter 'midiChannel' [-Wunused-parameter]
+    9 |   bool appliesToChannel(int midiChannel) override { return true; }
+      |                             ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:48: warning: unused parameter 'minSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:68: warning: unused parameter 'maxSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:70:57: warning: unused parameter 'style' [-Wunused-parameter]
+   70 |                         const juce::Slider::SliderStyle style,
+      |                                                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:71:39: warning: unused parameter 'slider' [-Wunused-parameter]
+   71 |                         juce::Slider &slider) override {
+      |                                       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:60:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   60 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:85:1: error: extraneous closing brace ('}')
+   85 | }
+      | ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:86:1: warning: extra ';' outside of a function is incompatible with C++98 [-Wc++98-compat-extra-semi]
+   86 | ;
+      | ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:105:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  105 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:140:3: error: unknown type name 'SequencerGrid'
+  140 |   SequencerGrid sequencerGrid;
+      |   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:171:56: warning: unused parameter 'index' [-Wunused-parameter]
+  171 | void KretzDrumVSTAudioProcessor::setCurrentProgram(int index) {}
+      |                                                        ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:173:67: warning: unused parameter 'index' [-Wunused-parameter]
+  173 | const juce::String KretzDrumVSTAudioProcessor::getProgramName(int index) {
+      |                                                                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:178:9: warning: unused parameter 'index' [-Wunused-parameter]
+  178 |     int index, const juce::String &newName) {}
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:178:36: warning: unused parameter 'newName' [-Wunused-parameter]
+  178 |     int index, const juce::String &newName) {}
+      |                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:187:27: warning: implicit conversion changes signedness: 'int' to 'uint32' (aka 'unsigned int') [-Wsign-conversion]
+  187 |   spec.maximumBlockSize = samplesPerBlock;
+      |                         ~ ^~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:188:22: warning: implicit conversion changes signedness: 'int' to 'uint32' (aka 'unsigned int') [-Wsign-conversion]
+  188 |   spec.numChannels = getTotalNumOutputChannels(); // Likely 2
+      |                    ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:201:43: warning: implicit conversion turns floating-point number into integer: 'double' to 'int' [-Wfloat-conversion]
+  201 |   delayLine.setMaximumDelayInSamples(2.0f * sampleRate); // 2 sec max
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~^~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:338:10: error: cannot initialize return object of type 'juce::AudioProcessorEditor *' with an rvalue of type 'KretzDrumVSTAudioProcessorEditor *'
+  338 |   return new KretzDrumVSTAudioProcessorEditor(*this);
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+16 warnings and 3 errors generated.
+make[2]: *** [CMakeFiles/KretzDrumVST.dir/Source/PluginProcessor.cpp.o] Error 1
+make[1]: *** [CMakeFiles/KretzDrumVST.dir/all] Error 2
+make: *** [all] Error 2

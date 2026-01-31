@@ -1,0 +1,237 @@
+[  5%] Built target KretzDrumVST_vst3_helper
+[  7%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/PluginEditor.cpp.o
+[ 10%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/DrumVoice.cpp.o
+[ 13%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 15%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 18%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+[ 21%] Building C object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 23%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 26%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+[ 28%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 31%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 34%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 36%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:48: warning: unused parameter 'minSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:68: warning: unused parameter 'maxSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:70:57: warning: unused parameter 'style' [-Wunused-parameter]
+   70 |                         const juce::Slider::SliderStyle style,
+      |                                                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:71:39: warning: unused parameter 'slider' [-Wunused-parameter]
+   71 |                         juce::Slider &slider) override {
+      |                                       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:91:68: warning: unused parameter 'isButtonDown' [-Wunused-parameter]
+   91 |   void drawComboBox(juce::Graphics &g, int width, int height, bool isButtonDown,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:92:25: warning: unused parameter 'buttonX' [-Wunused-parameter]
+   92 |                     int buttonX, int buttonY, int buttonW, int buttonH,
+      |                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:92:38: warning: unused parameter 'buttonY' [-Wunused-parameter]
+   92 |                     int buttonX, int buttonY, int buttonW, int buttonH,
+      |                                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:92:51: warning: unused parameter 'buttonW' [-Wunused-parameter]
+   92 |                     int buttonX, int buttonY, int buttonW, int buttonH,
+      |                                                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:92:64: warning: unused parameter 'buttonH' [-Wunused-parameter]
+   92 |                     int buttonX, int buttonY, int buttonW, int buttonH,
+      |                                                                ^
+[ 39%] Building CXX object CMakeFiles/KretzDrumVST.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:4:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.h:78:58: warning: implicit conversion turns floating-point number into integer: 'double' to 'int' [-Wfloat-conversion]
+   78 |       delayLine.setMaximumDelayInSamples(spec.sampleRate * 2.0);
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~^~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.h:79:61: warning: implicit conversion turns floating-point number into integer: 'double' to 'int' [-Wfloat-conversion]
+   79 |       preDelayLine.setMaximumDelayInSamples(spec.sampleRate * 0.5);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~^~~~~
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:30:23: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   30 |     nameLabel.setFont(juce::Font(13.0f, juce::Font::bold));
+      |                       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:30:23: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   30 |     nameLabel.setFont(juce::Font(13.0f, juce::Font::bold));
+      |                       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:33:25: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   33 |     middleLabel.setFont(juce::Font(13.0f));
+      |                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:38:22: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   38 |     valueBox.setFont(juce::Font(13.0f));
+      |                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:55:26: warning: implicit conversion loses floating-point precision: 'double' to 'float' [-Wimplicit-float-conversion]
+   55 |       float val = slider.getValue();
+      |             ~~~   ~~~~~~~^~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:7:22: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+    7 |   groupLabel.setFont(juce::Font(16.0f, juce::Font::bold));
+      |                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:7:22: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+    7 |   groupLabel.setFont(juce::Font(16.0f, juce::Font::bold));
+      |                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:54:8: warning: unused variable 'area' [-Wunused-variable]
+   54 |   auto area = getLocalBounds();
+      |        ^~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:152:24: error: expected ';' after expression
+  152 |           lfoShapeCombo));
+      |                        ^
+      |                        ;
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:152:24: error: expected expression
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:204:24: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  204 |       sendLbl->setFont(juce::Font(14.0f, juce::Font::bold));
+      |                        ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:204:24: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  204 |       sendLbl->setFont(juce::Font(14.0f, juce::Font::bold));
+      |                        ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:152:11: warning: expression result unused [-Wunused-value]
+  152 |           lfoShapeCombo));
+      |           ^~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:386:16: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  386 |   lbl->setFont(juce::Font(isSubHeader ? 12.0f : 15.0f, juce::Font::bold));
+      |                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:386:16: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  386 |   lbl->setFont(juce::Font(isSubHeader ? 12.0f : 15.0f, juce::Font::bold));
+      |                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:403:10: warning: unused variable 'col2' [-Wunused-variable]
+  403 |     auto col2 = area;
+      |          ^~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:410:9: warning: unused variable 'y2' [-Wunused-variable]
+  410 |     int y2 = 0;
+      |         ^~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:425:9: warning: unused variable 'childY' [-Wunused-variable]
+  425 |     int childY = 40;
+      |         ^~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:426:10: warning: unused variable 'useCol2' [-Wunused-variable]
+  426 |     bool useCol2 = false;
+      |          ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:427:9: warning: unused variable 'midPoint' [-Wunused-variable]
+  427 |     int midPoint = groups[0]->getChildren().size() / 2;
+      |         ^~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:516:69: warning: implicit conversion turns floating-point number into integer: 'double' to 'int' [-Wfloat-conversion]
+  516 |   trackControls.setBounds(mainRow.removeFromLeft(mainRow.getWidth() * 0.8));
+      |                                   ~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~^~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:506:8: warning: unused variable 'titleArea' [-Wunused-variable]
+  506 |   auto titleArea = area.removeFromTop(40);
+      |        ^~~~~~~~~
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:2:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:7:17: warning: constructor parameter 'trackIndex' shadows the field 'trackIndex' of 'DrumSound' [-Wshadow-field-in-constructor]
+    7 |   DrumSound(int trackIndex, int midiNote)
+      |                 ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:18:7: note: previous declaration is here
+   18 |   int trackIndex;
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:7:33: warning: constructor parameter 'midiNote' shadows the field 'midiNote' of 'DrumSound' [-Wshadow-field-in-constructor]
+    7 |   DrumSound(int trackIndex, int midiNote)
+      |                                 ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:19:7: note: previous declaration is here
+   19 |   int midiNote;
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:13:29: warning: unused parameter 'midiChannel' [-Wunused-parameter]
+   13 |   bool appliesToChannel(int midiChannel) override { return true; }
+      |                             ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:5:26: warning: constructor parameter 'assignedTrackIndex' shadows the field 'assignedTrackIndex' of 'DrumVoice' [-Wshadow-field-in-constructor]
+    5 |                      int assignedTrackIndex)
+      |                          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:58:7: note: previous declaration is here
+   58 |   int assignedTrackIndex = 0;
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:90:24: warning: implicit conversion loses floating-point precision: 'double' to 'float' [-Wimplicit-float-conversion]
+   90 |   pitchExpDecayCoeff = std::exp(-1.0 / (sampleRate * (decayMs / 1000.0)));
+      |                      ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:72:9: warning: unused variable 'pAmount' [-Wunused-variable]
+   72 |   float pAmount =
+      |         ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:179:9: warning: unused variable 'hpCutoff' [-Wunused-variable]
+  179 |   float hpCutoff =
+      |         ^~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:181:9: warning: unused variable 'hpRes' [-Wunused-variable]
+  181 |   float hpRes =
+      |         ^~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:36:31: warning: unused parameter 'midiNoteNumber' [-Wunused-parameter]
+   36 | void DrumVoice::startNote(int midiNoteNumber, float velocity,
+      |                               ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:37:51: warning: unused parameter 'sound' [-Wunused-parameter]
+   37 |                           juce::SynthesiserSound *sound,
+      |                                                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:38:31: warning: unused parameter 'currentPitchWheelPosition' [-Wunused-parameter]
+   38 |                           int currentPitchWheelPosition) {
+      |                               ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:187:32: warning: unused parameter 'velocity' [-Wunused-parameter]
+  187 | void DrumVoice::stopNote(float velocity, bool allowTailOff) {
+      |                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:214:37: warning: unused parameter 'newPitchWheelValue' [-Wunused-parameter]
+  214 | void DrumVoice::pitchWheelMoved(int newPitchWheelValue) {}
+      |                                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:216:37: warning: unused parameter 'controllerNumber' [-Wunused-parameter]
+  216 | void DrumVoice::controllerMoved(int controllerNumber, int newControllerValue) {}
+      |                                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:216:59: warning: unused parameter 'newControllerValue' [-Wunused-parameter]
+  216 | void DrumVoice::controllerMoved(int controllerNumber, int newControllerValue) {}
+      |                                                           ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:398:25: error: use of undeclared identifier 'lpCutoff'
+  398 |     float lpCutoffMod = lpCutoff + (lpEnvAmount * 8000.0f * envVal);
+      |                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:406:25: error: use of undeclared identifier 'hpCutoff'
+  406 |     float hpCutoffMod = hpCutoff + (hpEnvAmount * 4000.0f * envVal);
+      |                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:448:34: warning: unused parameter 'trackIdx' [-Wunused-parameter]
+  448 | void DrumVoice::updateParams(int trackIdx) {
+      |                                  ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:206:31: warning: private field 'audioProcessor' is not used [-Wunused-private-field]
+  206 |   KretzDrumVSTAudioProcessor &audioProcessor;
+      |                               ^
+32 warnings and 2 errors generated.
+make[3]: *** [CMakeFiles/KretzDrumVST.dir/Source/PluginEditor.cpp.o] Error 1
+make[3]: *** Waiting for unfinished jobs....
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:50:9: warning: private field 'tailOff' is not used [-Wunused-private-field]
+   50 |   float tailOff = 0.0f;
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:59:9: warning: private field 'panVal' is not used [-Wunused-private-field]
+   59 |   float panVal = 0.0f;
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:78:15: warning: private field 'octaveFreqs' is not used [-Wunused-private-field]
+   78 |   const float octaveFreqs[9] = {16.35f,  32.70f,   65.41f,   130.81f, 261.63f,
+      |               ^
+19 warnings and 2 errors generated.
+make[3]: *** [CMakeFiles/KretzDrumVST.dir/Source/DrumVoice.cpp.o] Error 1
+make[2]: *** [CMakeFiles/KretzDrumVST.dir/all] Error 2
+make[1]: *** [CMakeFiles/KretzDrumVST_VST3.dir/rule] Error 2
+make: *** [KretzDrumVST_VST3] Error 2

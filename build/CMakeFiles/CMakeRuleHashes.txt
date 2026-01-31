@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+103c15479fc6450398b92a51214f2c2c KretzDrumVST_artefacts/JuceLibraryCode/KretzDrumVST_AU/PkgInfo
+f9870cdd44967a700878c169b5b48dba KretzDrumVST_artefacts/JuceLibraryCode/KretzDrumVST_Standalone/PkgInfo
+3796517b62c05881ff440aa7f9528003 KretzDrumVST_artefacts/JuceLibraryCode/KretzDrumVST_VST3/PkgInfo

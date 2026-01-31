@@ -1,0 +1,48 @@
+{
+  "Name": "Kretz analog drum machine",
+  "Version": "0.0.1",
+  "Factory Info": {
+    "Vendor": "Kretz Audio Systems",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4A7563654B72747A",
+      "Category": "Audio Module Class",
+      "Name": "Kretz analog drum machine",
+      "Vendor": "Kretz Audio Systems",
+      "Version": "0.0.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4A7563654B72747A",
+      "Category": "Component Controller Class",
+      "Name": "Kretz analog drum machine",
+      "Vendor": "Kretz Audio Systems",
+      "Version": "0.0.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

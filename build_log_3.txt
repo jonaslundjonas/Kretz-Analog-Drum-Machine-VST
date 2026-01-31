@@ -1,0 +1,223 @@
+[  1%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/PluginProcessor.cpp.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:2:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:8:26: warning: unused parameter 'midiNoteNumber' [-Wunused-parameter]
+    8 |   bool appliesToNote(int midiNoteNumber) override { return true; }
+      |                          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:9:29: warning: unused parameter 'midiChannel' [-Wunused-parameter]
+    9 |   bool appliesToChannel(int midiChannel) override { return true; }
+      |                             ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:48: warning: unused parameter 'minSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:68: warning: unused parameter 'maxSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:70:57: warning: unused parameter 'style' [-Wunused-parameter]
+   70 |                         const juce::Slider::SliderStyle style,
+      |                                                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:71:39: warning: unused parameter 'slider' [-Wunused-parameter]
+   71 |                         juce::Slider &slider) override {
+      |                                       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:60:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   60 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:121:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  121 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:171:56: warning: unused parameter 'index' [-Wunused-parameter]
+  171 | void KretzDrumVSTAudioProcessor::setCurrentProgram(int index) {}
+      |                                                        ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:173:67: warning: unused parameter 'index' [-Wunused-parameter]
+  173 | const juce::String KretzDrumVSTAudioProcessor::getProgramName(int index) {
+      |                                                                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:178:9: warning: unused parameter 'index' [-Wunused-parameter]
+  178 |     int index, const juce::String &newName) {}
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:178:36: warning: unused parameter 'newName' [-Wunused-parameter]
+  178 |     int index, const juce::String &newName) {}
+      |                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:187:27: warning: implicit conversion changes signedness: 'int' to 'uint32' (aka 'unsigned int') [-Wsign-conversion]
+  187 |   spec.maximumBlockSize = samplesPerBlock;
+      |                         ~ ^~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:188:22: warning: implicit conversion changes signedness: 'int' to 'uint32' (aka 'unsigned int') [-Wsign-conversion]
+  188 |   spec.numChannels = getTotalNumOutputChannels(); // Likely 2
+      |                    ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:201:43: warning: implicit conversion turns floating-point number into integer: 'double' to 'int' [-Wfloat-conversion]
+  201 |   delayLine.setMaximumDelayInSamples(2.0f * sampleRate); // 2 sec max
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~^~~~~~~~~~~~
+15 warnings generated.
+[  3%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/PluginEditor.cpp.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:48: warning: unused parameter 'minSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:68: warning: unused parameter 'maxSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:70:57: warning: unused parameter 'style' [-Wunused-parameter]
+   70 |                         const juce::Slider::SliderStyle style,
+      |                                                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:71:39: warning: unused parameter 'slider' [-Wunused-parameter]
+   71 |                         juce::Slider &slider) override {
+      |                                       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:60:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+   60 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:121:21: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+  121 |       label.setFont(12.0f);
+      |                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:7:22: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+    7 |   groupLabel.setFont(juce::Font(16.0f, juce::Font::bold));
+      |                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:7:22: warning: 'Font' is deprecated: Use the constructor that takes a FontOptions argument [-Wdeprecated-declarations]
+    7 |   groupLabel.setFont(juce::Font(16.0f, juce::Font::bold));
+      |                      ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/_deps/juce-src/modules/juce_graphics/fonts/juce_Font.h:76:7: note: 'Font' has been explicitly marked deprecated here
+   76 |     [[deprecated ("Use the constructor that takes a FontOptions argument")]]
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:51:8: warning: unused variable 'area' [-Wunused-variable]
+   51 |   auto area = getLocalBounds();
+      |        ^~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:345:8: warning: unused variable 'topBar' [-Wunused-variable]
+  345 |   auto topBar = area.removeFromTop(40);
+      |        ^~~~~~
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:150:31: warning: private field 'audioProcessor' is not used [-Wunused-private-field]
+  150 |   KretzDrumVSTAudioProcessor &audioProcessor;
+      |                               ^
+11 warnings generated.
+[  4%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/DrumVoice.cpp.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:2:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:8:26: warning: unused parameter 'midiNoteNumber' [-Wunused-parameter]
+    8 |   bool appliesToNote(int midiNoteNumber) override { return true; }
+      |                          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:9:29: warning: unused parameter 'midiChannel' [-Wunused-parameter]
+    9 |   bool appliesToChannel(int midiChannel) override { return true; }
+      |                             ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:19:51: warning: unused parameter 'sound' [-Wunused-parameter]
+   19 |                           juce::SynthesiserSound *sound,
+      |                                                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:20:31: warning: unused parameter 'currentPitchWheelPosition' [-Wunused-parameter]
+   20 |                           int currentPitchWheelPosition) {
+      |                               ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:185:32: warning: unused parameter 'velocity' [-Wunused-parameter]
+  185 | void DrumVoice::stopNote(float velocity, bool allowTailOff) {
+      |                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:193:37: warning: unused parameter 'newPitchWheelValue' [-Wunused-parameter]
+  193 | void DrumVoice::pitchWheelMoved(int newPitchWheelValue) {}
+      |                                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:194:37: warning: unused parameter 'controllerNumber' [-Wunused-parameter]
+  194 | void DrumVoice::controllerMoved(int controllerNumber, int newControllerValue) {}
+      |                                     ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:194:59: warning: unused parameter 'newControllerValue' [-Wunused-parameter]
+  194 | void DrumVoice::controllerMoved(int controllerNumber, int newControllerValue) {}
+      |                                                           ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:249:11: warning: unused variable 'punchLevel' [-Wunused-variable]
+  249 |     float punchLevel = 1.0f + punchAmt * 3.0f;
+      |           ^~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:284:26: warning: implicit conversion loses floating-point precision: 'double' to 'float' [-Wimplicit-float-conversion]
+  283 |         float lpEnvMax =
+      |               ~~~~~~~~
+  284 |             lpBaseCutoff + lpEnvAmount * (sampleRate / 2.1f - lpBaseCutoff);
+      |             ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:292:26: warning: implicit conversion loses floating-point precision: 'double' to 'float' [-Wimplicit-float-conversion]
+  291 |         float hpEnvMax =
+      |               ~~~~~~~~
+  292 |             hpBaseCutoff + hpEnvAmount * (sampleRate / 2.1f - hpBaseCutoff);
+      |             ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:389:34: warning: unused parameter 'trackIdx' [-Wunused-parameter]
+  389 | void DrumVoice::updateParams(int trackIdx) {
+      |                                  ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.cpp:1:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:46:9: warning: private field 'tailOff' is not used [-Wunused-private-field]
+   46 |   float tailOff = 0.0f;
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:50:9: warning: private field 'panVal' is not used [-Wunused-private-field]
+   50 |   float panVal = 0.0f;
+      |         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumVoice.h:51:9: warning: private field 'trackVol' is not used [-Wunused-private-field]
+   51 |   float trackVol = 1.0f;
+      |         ^
+15 warnings generated.
+[  6%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/Sequencer.cpp.o
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:8:21: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+    8 |     tracks[0].steps[i].active = true;
+      |     ~~~~~~          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:11:29: warning: unused parameter 'numSamples' [-Wunused-parameter]
+   11 | void Sequencer::process(int numSamples, const juce::AudioPlayHead *playHead) {
+      |                             ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:61:25: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   61 |     if (tracks[t].steps[stepIdx].active) {
+      |         ~~~~~~          ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:74:37: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   74 |         float vel = tracks[t].steps[stepIdx].velocity / 127.0f;
+      |                     ~~~~~~          ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:83:28: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   83 |     tracks[trackIdx].steps[stepIdx].active =
+      |     ~~~~~~                 ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:84:33: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   84 |         !tracks[trackIdx].steps[stepIdx].active;
+      |          ~~~~~~                 ^~~~~~~
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/Sequencer.cpp:89:35: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   89 |     return tracks[trackIdx].steps[stepIdx].active;
+      |            ~~~~~~                 ^~~~~~~
+7 warnings generated.
+[  7%] Linking CXX static library "KretzDrumVST_artefacts/libKretz Drum Machine_SharedCode.a"
+[ 35%] Built target KretzDrumVST
+[ 37%] Linking CXX executable "KretzDrumVST_artefacts/Standalone/Kretz Drum Machine.app/Contents/MacOS/Kretz Drum Machine"
+[ 56%] Built target KretzDrumVST_Standalone
+[ 57%] Linking CXX CFBundle shared module "KretzDrumVST_artefacts/AU/Kretz Drum Machine.component/Contents/MacOS/Kretz Drum Machine"
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/KretzDrumVST_artefacts/AU/Kretz Drum Machine.component: code has no resources but signature indicates they must be present
+-- Replacing invalid signature with ad-hoc signature
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/KretzDrumVST_artefacts/AU/Kretz Drum Machine.component: replacing existing signature
+-- Destination /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component exists, overwriting
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/_CodeSignature
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/_CodeSignature/CodeResources
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/MacOS
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/MacOS/Kretz Drum Machine
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/Info.plist
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/Components/Kretz Drum Machine.component/Contents/PkgInfo
+[ 76%] Built target KretzDrumVST_AU
+[ 79%] Built target KretzDrumVST_vst3_helper
+[ 81%] Linking CXX CFBundle shared module "KretzDrumVST_artefacts/VST3/Kretz Drum Machine.vst3/Contents/MacOS/Kretz Drum Machine"
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/KretzDrumVST_artefacts/VST3/Kretz Drum Machine.vst3: code has no resources but signature indicates they must be present
+-- Replacing invalid signature with ad-hoc signature
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/KretzDrumVST_artefacts/VST3/Kretz Drum Machine.vst3: replacing existing signature
+removing moduleinfo.json
+creating /Users/jonaslund/Documents/Antigravity/KretzDrumVST/build/KretzDrumVST_artefacts//VST3/Kretz Drum Machine.vst3
+-- Destination /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3 exists, overwriting
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/_CodeSignature
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/_CodeSignature/CodeResources
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/MacOS
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/MacOS/Kretz Drum Machine
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/Resources
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/Resources/moduleinfo.json
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/Info.plist
+-- Installing: /Users/jonaslund/Library/Audio/Plug-Ins/VST3/Kretz Drum Machine.vst3/Contents/PkgInfo
+[100%] Built target KretzDrumVST_VST3

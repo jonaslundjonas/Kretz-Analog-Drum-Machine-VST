@@ -1,0 +1,88 @@
+[  1%] Building CXX object CMakeFiles/KretzDrumVST.dir/Source/PluginProcessor.cpp.o
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:2:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:8:26: warning: unused parameter 'midiNoteNumber' [-Wunused-parameter]
+    8 |   bool appliesToNote(int midiNoteNumber) override { return true; }
+      |                          ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/DrumSound.h:9:29: warning: unused parameter 'midiChannel' [-Wunused-parameter]
+    9 |   bool appliesToChannel(int midiChannel) override { return true; }
+      |                             ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:48: warning: unused parameter 'minSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:69:68: warning: unused parameter 'maxSliderPos' [-Wunused-parameter]
+   69 |                         float sliderPos, float minSliderPos, float maxSliderPos,
+      |                                                                    ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:70:57: warning: unused parameter 'style' [-Wunused-parameter]
+   70 |                         const juce::Slider::SliderStyle style,
+      |                                                         ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/KretzLookAndFeel.h:71:39: warning: unused parameter 'slider' [-Wunused-parameter]
+   71 |                         juce::Slider &slider) override {
+      |                                       ^
+In file included from /Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:3:
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:150:19: error: field has incomplete type 'TrackControls'
+  150 |     TrackControls trackControls;
+      |                   ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginEditor.h:40:7: note: definition of 'TrackControls' is not complete until the closing '}'
+   40 | class TrackControls : public juce::Component {
+      |       ^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:6:29: error: non-friend class member 'KretzDrumVSTAudioProcessor' cannot have a qualified name
+    6 | KretzDrumVSTAudioProcessor::KretzDrumVSTAudioProcessor()
+      | ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:23:29: error: non-friend class member '~KretzDrumVSTAudioProcessor' cannot have a qualified name
+   23 | KretzDrumVSTAudioProcessor::~KretzDrumVSTAudioProcessor() {}
+      | ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:26:29: error: non-friend class member 'createParameterLayout' cannot have a qualified name
+   26 | KretzDrumVSTAudioProcessor::createParameterLayout() {
+      | ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:137:48: error: non-friend class member 'getName' cannot have a qualified name
+  137 | const juce::String KretzDrumVSTAudioProcessor::getName() const {
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:141:34: error: non-friend class member 'acceptsMidi' cannot have a qualified name
+  141 | bool KretzDrumVSTAudioProcessor::acceptsMidi() const {
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:149:34: error: non-friend class member 'producesMidi' cannot have a qualified name
+  149 | bool KretzDrumVSTAudioProcessor::producesMidi() const {
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:157:34: error: non-friend class member 'isMidiEffect' cannot have a qualified name
+  157 | bool KretzDrumVSTAudioProcessor::isMidiEffect() const {
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:165:36: error: non-friend class member 'getTailLengthSeconds' cannot have a qualified name
+  165 | double KretzDrumVSTAudioProcessor::getTailLengthSeconds() const { return 0.0; }
+      |        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:167:33: error: non-friend class member 'getNumPrograms' cannot have a qualified name
+  167 | int KretzDrumVSTAudioProcessor::getNumPrograms() { return 1; }
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:169:33: error: non-friend class member 'getCurrentProgram' cannot have a qualified name
+  169 | int KretzDrumVSTAudioProcessor::getCurrentProgram() { return 0; }
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:171:34: error: non-friend class member 'setCurrentProgram' cannot have a qualified name
+  171 | void KretzDrumVSTAudioProcessor::setCurrentProgram(int index) {}
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:173:48: error: non-friend class member 'getProgramName' cannot have a qualified name
+  173 | const juce::String KretzDrumVSTAudioProcessor::getProgramName(int index) {
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:177:34: error: non-friend class member 'changeProgramName' cannot have a qualified name
+  177 | void KretzDrumVSTAudioProcessor::changeProgramName(
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:181:34: error: non-friend class member 'prepareToPlay' cannot have a qualified name
+  181 | void KretzDrumVSTAudioProcessor::prepareToPlay(double sampleRate,
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:204:34: error: non-friend class member 'releaseResources' cannot have a qualified name
+  204 | void KretzDrumVSTAudioProcessor::releaseResources() {}
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:207:34: error: non-friend class member 'isBusesLayoutSupported' cannot have a qualified name
+  207 | bool KretzDrumVSTAudioProcessor::isBusesLayoutSupported(
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:227:34: error: non-friend class member 'processBlock' cannot have a qualified name
+  227 | void KretzDrumVSTAudioProcessor::processBlock(juce::AudioBuffer<float> &buffer,
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/Users/jonaslund/Documents/Antigravity/KretzDrumVST/Source/PluginProcessor.cpp:335:34: error: non-friend class member 'hasEditor' cannot have a qualified name
+  335 | bool KretzDrumVSTAudioProcessor::hasEditor() const { return true; }
+      |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 warnings and 20 errors generated.
+make[2]: *** [CMakeFiles/KretzDrumVST.dir/Source/PluginProcessor.cpp.o] Error 1
+make[1]: *** [CMakeFiles/KretzDrumVST.dir/all] Error 2
+make: *** [all] Error 2
